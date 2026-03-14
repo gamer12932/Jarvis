@@ -1,0 +1,13 @@
+{
+  "session_id": "6ba394b2-9bfe-4a75-ac1d-5c36ed4550de",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello, Boss. I'm ready when you are."
+    }
+  ]
+}

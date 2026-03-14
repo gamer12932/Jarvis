@@ -1,0 +1,21 @@
+{
+  "session_id": "a6e537b5-6147-42a1-8fbf-f3d9c45fa3f8",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what's the time?"
+    },
+    {
+      "role": "assistant",
+      "content": "The current time is 11:49:12, Sir."
+    },
+    {
+      "role": "user",
+      "content": "hmm"
+    },
+    {
+      "role": "assistant",
+      "content": "Is there something on your mind, Boss?"
+    }
+  ]
+}

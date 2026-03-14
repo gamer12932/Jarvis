@@ -1,0 +1,53 @@
+{
+  "session_id": "1f8263b8-6d79-41b5-9f30-bf4ba0668e9d",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hii"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Aadit kumar, how can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi again, Aadit kumar, what's on your mind?"
+    },
+    {
+      "role": "user",
+      "content": "nothing"
+    },
+    {
+      "role": "assistant",
+      "content": "Just relaxing, Aadit kumar. If you need anything or want to chat, I'm here."
+    },
+    {
+      "role": "user",
+      "content": "remember that you have to call me sir/boss as per the sentence. okay?"
+    },
+    {
+      "role": "assistant",
+      "content": "I'll make sure to address you as Boss from now on. So, is there anything I can help you with, Boss?"
+    },
+    {
+      "role": "user",
+      "content": "what is the price of Bitcoin in INR"
+    },
+    {
+      "role": "assistant",
+      "content": "The current price of 1 Bitcoin in Indian Rupees is approximately ₹6,589,063.36, Boss."
+    },
+    {
+      "role": "user",
+      "content": "price of gold in India"
+    },
+    {
+      "role": "assistant",
+      "content": "The current price of gold in India is ₹16,069 per gram for 24K, ₹14,730 per gram for 22K, and ₹12,052 per gram for 18K, Boss."
+    }
+  ]
+}

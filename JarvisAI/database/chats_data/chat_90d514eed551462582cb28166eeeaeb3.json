@@ -1,0 +1,13 @@
+{
+  "session_id": "90d514ee-d551-4625-82cb-28166eeeaeb3",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Good day Aadit kumar, I'm ready when you are."
+    }
+  ]
+}

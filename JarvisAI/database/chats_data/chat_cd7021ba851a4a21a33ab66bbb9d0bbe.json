@@ -1,0 +1,37 @@
+{
+  "session_id": "cd7021ba-851a-4a21-a33a-b66bbb9d0bbe",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I am back again"
+    },
+    {
+      "role": "assistant",
+      "content": "Welcome back, Boss. I'm ready when you are."
+    },
+    {
+      "role": "user",
+      "content": "main kiske sath Tumko pata hai main kiske sath rahata hun"
+    },
+    {
+      "role": "assistant",
+      "content": "Boss, the line \"main kiske sath Tumko pata hai main kiske sath rahata hun\" is from a poem by Sandeep Koul Nadim, and it reflects the poet's feelings about relationships and companionship."
+    },
+    {
+      "role": "user",
+      "content": "main tumko bata raha hun Tumko pata hai ki main kiske sath rahata hun"
+    },
+    {
+      "role": "assistant",
+      "content": "Boss, I understand you're telling me that you're sharing something personal with me, and you're asking if I know who you live with. As your assistant, I recall that you're Aadit Kumar, and I don't have specific information about your living situation, but I'm here to listen if you'd like to share more."
+    },
+    {
+      "role": "user",
+      "content": "i live with my mother, father and sister"
+    },
+    {
+      "role": "assistant",
+      "content": "Boss, thank you for sharing that with me. I'm glad to know you live with your loving family, including your mother, father, and sister."
+    }
+  ]
+}

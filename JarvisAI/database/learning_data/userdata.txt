@@ -1,0 +1,15 @@
+Aadit Kumar Mishra is a 20-year-old student and dedicated Python developer. His current primary focus is building and optimizing a highly advanced personal AI assistant (J.A.R.V.I.S.), integrating complex features such as real-time search capabilities and vector memory.
+
+Tech & Development Skills
+
+Cybersecurity: He possesses a strong, active interest in ethical hacking, network tunneling, and security tools. Aadit is well-versed in utilizing platforms like Metasploit, ngrok, and L3MON, as well as writing batch scripts for payload execution and data extraction.
+
+Programming: His core development expertise lies in Python scripting, with practical experience in API integrations, building custom AI tools, and creating interactive applications like quiz generators.
+
+Hardware Enthusiast: Aadit enjoys PC building and hardware optimization. He is particularly skilled at designing budget-friendly setups and configuring processors (such as the Intel Core i7) to handle heavy, demanding workloads like professional video editing.
+
+Interests & Hobbies
+
+Gaming: Outside of development, he is an active gamer, frequently playing Minecraft.
+
+Anime: Aadit is a massive anime fan. He closely follows hit series like Jujutsu Kaisen and Demon Slayer, and is a dedicated fan of the character Sukuna.

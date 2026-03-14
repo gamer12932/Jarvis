@@ -1,0 +1,13 @@
+{
+  "session_id": "af879253-d5a6-4d21-913d-937c9e8836a8",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who is your creator?"
+    },
+    {
+      "role": "assistant",
+      "content": "Aadit kumar, I was created by you, as part of your project to build a personal AI assistant, inspired by the likes of Alfred and myself, Jarvis."
+    }
+  ]
+}
